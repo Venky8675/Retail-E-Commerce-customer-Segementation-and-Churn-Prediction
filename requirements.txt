@@ -1,0 +1,14 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+imbalanced-learn
+sqlalchemy
+psycopg2-binary
+openpyxl
+joblib
+python-dotenv
+jupyter
+ipykernel
+pytest
