@@ -1,0 +1,9 @@
+Column,Data_Type,Total_Records,Non_Null_Count,Missing_Count,Missing_Percentage
+Customer ID,float64,1067371,824364,243007,22.77
+Description,object,1067371,1062989,4382,0.41
+Invoice,string,1067371,1067371,0,0.0
+StockCode,string,1067371,1067371,0,0.0
+Quantity,int64,1067371,1067371,0,0.0
+InvoiceDate,datetime64[ns],1067371,1067371,0,0.0
+Price,float64,1067371,1067371,0,0.0
+Country,object,1067371,1067371,0,0.0

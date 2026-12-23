@@ -1,0 +1,13 @@
+Validation_Rule,Issue_Count,Issue_Percentage
+Missing Customer ID,243007,22.7669
+Missing Description,4382,0.4105
+Duplicate Rows,34335,3.2168
+Negative Quantity,22950,2.1501
+Zero Quantity,0,0.0
+Negative Price,5,0.0005
+Zero Price,6202,0.5811
+Cancelled Transaction,19494,1.8264
+Missing Invoice,0,0.0
+Missing StockCode,0,0.0
+Missing InvoiceDate,0,0.0
+Missing Country,0,0.0

@@ -1,0 +1,9 @@
+Column,Exists,Actual_Data_Type,Status
+Invoice,True,string,PASS
+StockCode,True,string,PASS
+Description,True,object,PASS
+Quantity,True,int64,PASS
+InvoiceDate,True,datetime64[ns],PASS
+Price,True,float64,PASS
+Customer ID,True,float64,PASS
+Country,True,object,PASS

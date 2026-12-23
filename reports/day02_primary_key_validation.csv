@@ -1,0 +1,4 @@
+Column,Unique_Count,Missing_Count,Is_Unique,Can_Be_Primary_Key
+Invoice,53628,0,False,False
+StockCode,5305,0,False,False
+Customer ID,5942,243007,False,False
