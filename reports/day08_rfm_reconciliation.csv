@@ -1,0 +1,4 @@
+metric,max_absolute_difference,tolerance,status
+recency,0.0,0.0,PASS
+frequency,0.0,0.0,PASS
+monetary,0.0,0.011,PASS

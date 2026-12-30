@@ -1,0 +1,9 @@
+{
+  "selected_k": 2,
+  "random_state": 42,
+  "n_init": 20,
+  "silhouette_sample_size": 2500,
+  "minimum_cluster_size": 59,
+  "fallback_used": false,
+  "selection_rule": "Highest sampled silhouette among k=2..10 with every cluster at least 1% of customers (min 2); otherwise highest valid silhouette."
+}

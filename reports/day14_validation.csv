@@ -1,0 +1,13 @@
+check,status
+All customers retained,PASS
+Unique customer IDs,PASS
+Unmodified RFM values,PASS
+No missing labels,PASS
+Expected number of clusters,PASS
+Saved model reproduces clusters,PASS
+Segment mapping matches,PASS
+Profile counts and revenue match,PASS
+Customer counts reconcile,PASS
+Monetary values reconcile,PASS
+Customer shares sum to 100%,PASS
+Revenue shares sum to 100%,PASS

@@ -1,0 +1,4 @@
+feature,standard_mean,standard_std_population,robust_median,robust_iqr
+recency,8.703483663614702e-17,1.0,0.0,1.0
+frequency,2.3813698357390225e-16,1.0,0.0,1.0
+monetary,-1.6923440457028586e-16,1.0,2.362476533845914e-16,0.9999999999999999

@@ -1,0 +1,3 @@
+cluster,customers,median_recency,mean_recency,median_frequency,mean_frequency,median_monetary,mean_monetary,revenue,repeat_customers,segment,recommendation,customer_share_pct,revenue_share_pct,repeat_purchase_rate_pct
+0,3546,291.5,301.05273547659334,2.0,2.0947546531302876,414.16499999999996,611.5541511562324,2168571.02,1925,Longer-inactive lower-engagement (C0),Test low-cost reactivation; avoid over-spending.,60.326641714869005,12.481124902457534,54.28652002256063
+1,2332,24.0,51.04631217838765,8.0,12.667667238421956,2852.505,6520.6832032590055,15206233.23,2330,Champions (C1),Reward and retain with VIP benefits.,39.673358285130995,87.51887509754246,99.91423670668954
