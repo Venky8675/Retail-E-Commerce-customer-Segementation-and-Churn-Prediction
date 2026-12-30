@@ -1,0 +1,7 @@
+Metric,Pandas_Result,PostgreSQL_Result,Difference,Status
+total_records,1000,1000,0,PASS
+unique_customers,49,49,0,PASS
+unique_invoices,60,60,0,PASS
+unique_products,613,613,0,PASS
+unique_countries,7,7,0,PASS
+missing_customer_ids,6,6,0,PASS
