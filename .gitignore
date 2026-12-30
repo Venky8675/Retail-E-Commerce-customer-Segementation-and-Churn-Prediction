@@ -28,3 +28,20 @@ models/*.pkl
 
 # VS Code
 .vscode/
+
+.env
+.env.local
+
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+logs/
+*.log
+
+data/raw/*
+data/interim/*
+data/processed/*
+
+notebooks/online_retail_combined.csv

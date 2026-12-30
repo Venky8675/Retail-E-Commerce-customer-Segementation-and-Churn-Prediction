@@ -1,0 +1,13 @@
+Metric,Value
+Raw Records,1067371.0
+Duplicates Removed,34335.0
+Deduplicated Records,1033036.0
+Descriptions Recovered,2986.0
+Unresolved Descriptions,1289.0
+Cleaned Purchase Records,1007913.0
+Customer Transaction Records,779425.0
+Anonymous Purchase Records,228488.0
+Return or Cancellation Records,22497.0
+Quarantined Records,2626.0
+Unique Identified Customers,5878.0
+Gross Purchase Revenue,20476260.45

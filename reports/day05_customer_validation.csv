@@ -1,0 +1,8 @@
+Validation_Rule,Issue_Count,Status
+Missing Customer IDs,0,PASS
+Negative Quantities,0,PASS
+Zero Quantities,0,PASS
+Negative Prices,0,PASS
+Zero Prices,0,PASS
+Cancelled Invoices,0,PASS
+Missing Invoice Dates,0,PASS
