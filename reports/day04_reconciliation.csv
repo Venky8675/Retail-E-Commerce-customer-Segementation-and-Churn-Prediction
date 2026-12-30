@@ -1,0 +1,14 @@
+Metric,Expected_Value,Actual_Value,Difference,Status
+total_records,1067371,1067371,0,PASS
+unique_customers,5942,5942,0,PASS
+unique_invoices,53628,53628,0,PASS
+unique_products,5305,5305,0,PASS
+unique_countries,43,43,0,PASS
+missing_customer_ids,243007,243007,0,PASS
+missing_descriptions,4382,4382,0,PASS
+negative_quantities,22950,22950,0,PASS
+zero_quantities,0,0,0,PASS
+negative_prices,5,5,0,PASS
+zero_prices,6202,6202,0,PASS
+cancelled_transactions,19494,19494,0,PASS
+duplicate_records,34335,34335,0,PASS

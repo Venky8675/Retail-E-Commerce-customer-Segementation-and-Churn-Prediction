@@ -1,0 +1,9 @@
+Metric,Value
+Expected Records,1067371
+Inserted Records,1067371
+Database Records,1067371
+Batch Size,100000
+Total Batches,11
+Ingestion Time (Seconds),20.56
+Records Per Second,51907.46
+Status,SUCCESS
