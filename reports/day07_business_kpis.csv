@@ -1,0 +1,2 @@
+transaction_lines,total_orders,total_customers,unique_products,unique_countries,total_units_sold,gross_revenue,average_order_value,identified_revenue,anonymous_revenue
+1007913,40077,5878,4745,43,11205148,20476260.45,510.92,17374804.27,3101456.18

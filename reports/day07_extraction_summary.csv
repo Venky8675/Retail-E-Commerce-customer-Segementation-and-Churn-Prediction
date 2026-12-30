@@ -1,0 +1,8 @@
+Dataset,Rows,Columns,File_Size_MB,File_Path
+customer_features,5878,15,0.46,data\processed\customer_features.csv
+customer_order_history,36969,7,1.75,data\processed\customer_order_history.csv
+monthly_sales,25,7,0.0,data\processed\monthly_sales.csv
+product_performance,4745,6,0.14,data\processed\product_performance.csv
+country_performance,43,8,0.0,data\processed\country_performance.csv
+business_kpis,1,10,0.0,reports\day07_business_kpis.csv
+customer_loyalty,1,4,0.0,reports\day07_customer_loyalty.csv

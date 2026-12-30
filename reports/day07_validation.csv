@@ -1,0 +1,16 @@
+Validation_Rule,Expected_Value,Actual_Value,Difference,Tolerance,Status
+Customer feature count,5878.0,5878.0,0.0,0.0,PASS
+Duplicate customer IDs,0.0,0.0,0.0,0.0,PASS
+Missing customer IDs,0.0,0.0,0.0,0.0,PASS
+Invalid RFM records,0.0,0.0,0.0,0.0,PASS
+Customer monetary total,17374804.27,17374804.25,-0.02,58.78,PASS
+Gross purchase revenue,20476260.45,20476260.45,0.0,0.01,PASS
+Identified customer revenue,17374804.27,17374804.27,0.0,0.01,PASS
+Anonymous customer revenue,3101456.18,3101456.18,0.0,0.01,PASS
+Repeat customers,4255.0,4255.0,0.0,0.0,PASS
+One-time customers,1623.0,1623.0,0.0,0.0,PASS
+Repeat purchase rate,72.39,72.39,0.0,0.01,PASS
+Customer order reconciliation,36969.0,36969.0,0.0,0.0,PASS
+Monthly revenue reconciliation,20476260.45,20476260.439999998,-0.01,0.25,PASS
+Product revenue reconciliation,20476260.45,20476260.45,0.0,47.45,PASS
+Country revenue reconciliation,20476260.45,20476260.450000003,0.0,0.43,PASS

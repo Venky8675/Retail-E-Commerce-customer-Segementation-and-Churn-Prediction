@@ -1,0 +1,5 @@
+Metric,Python_Result,PostgreSQL_Result,Status
+customers,5878.0,5878.0,PASS
+total_orders,36969.0,36969.0,PASS
+total_revenue,17374804.25,17374804.25,PASS
+repeat_customers,4255.0,4255.0,PASS
